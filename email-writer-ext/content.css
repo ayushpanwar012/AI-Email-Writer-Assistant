@@ -1,0 +1,27 @@
+/* Custom styling for your AI button to ensure it stands out */
+.ai-reply-button {
+    background-color: #1a73e8 !important; /* Google Blue */
+    color: white !important;
+    padding: 0 16px !important;
+    text-align: center !important;
+    font-weight: 500 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.ai-reply-button:hover {
+    box-shadow: 0 1px 2px 0 rgba(60,64,67,0.302), 0 1px 3px 1px rgba(60,64,67,0.149) !important;
+    background-color: #185abc !important;
+}
+
+/* Style the tone selector to match Gmail's material design */
+.ai-tone-selector {
+    height: 32px;
+    border: 1px solid #dadce0;
+    border-radius: 4px;
+    color: #3c4043;
+    font-size: 14px;
+    padding: 0 8px;
+    outline: none;
+}
